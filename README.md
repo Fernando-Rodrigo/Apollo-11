@@ -8,6 +8,7 @@
 🌐
 [Azerbaijani][AZ],
 [bahasa Indonesia][ID],
+[Basa Jawa][JV],
 [Català][CA],
 [Čeština][CZ],
 [Dansk][DA],
@@ -25,6 +26,7 @@
 [Polski][PL],
 [Português][PT_BR],
 [Română][RO],
+[Suomi][FI],
 [Svenska][SV],
 [tiếng Việt][VI],
 [Türkçe][TR],
@@ -42,7 +44,8 @@
 [한국어][KO_KR],
 [日本語][JA],
 [正體中文][ZH_TW],
-[简体中文][ZH_CN]
+[简体中文][ZH_CN],
+[മലയാളം][ML]
 
 [AR]:Translations/README.ar.md
 [AS_IN]:Translations/README.as_in.md
@@ -56,6 +59,7 @@
 [EN]:README.md
 [ES]:Translations/README.es.md
 [FA]:Translations/README.fa.md
+[FI]:Translations/README.fi.md
 [FR]:Translations/README.fr.md
 [GL]:Translations/README.gl.md
 [GR]:Translations/README.gr.md
@@ -63,6 +67,7 @@
 [ID]:Translations/README.id.md
 [IT]:Translations/README.it.md
 [JA]:Translations/README.ja.md
+[JV]:Translations/README.jv.md
 [KO_KR]:Translations/README.ko_kr.md
 [KU]:Translations/README.ku.md
 [LT]:Translations/README.lt.md
@@ -81,7 +86,7 @@
 [VI]:Translations/README.vi.md
 [ZH_CN]:Translations/README.zh_cn.md
 [ZH_TW]:Translations/README.zh_tw.md
-
+[ML]:Translations/README.ml.md
 Original Apollo 11 guidance computer (AGC) source code for Command Module (Comanche055) and Lunar Module (Luminary099). Digitized by the folks at [Virtual AGC][3] and [MIT Museum][4]. The goal is to be a repo for the original Apollo 11 source code. As such, PRs are welcome for any issues identified between the transcriptions in this repository and the original source scans for [Luminary 099][5] and [Comanche 055][6], as well as any files I may have missed.
 
 ## Contributing

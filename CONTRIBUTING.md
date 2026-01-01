@@ -3,6 +3,7 @@
 🌐
 [Azerbaijani][AZ],
 [bahasa Indonesia][ID],
+[Basa Jawa][JV],
 [Català][CA]،
 [Čeština][CZ],
 [Dansk][DA],
@@ -30,7 +31,8 @@
 [한국어][KO_KR],
 [日本語][JA],
 [正體中文][ZH_TW],
-[简体中文][ZH_CN]
+[简体中文][ZH_CN],
+[Basa Jawa][JV]
 
 [AR]:Translations/CONTRIBUTING.ar.md
 [AZ]:Translations/CONTRIBUTING.az.md
@@ -47,6 +49,7 @@
 [ID]:Translations/CONTRIBUTING.id.md
 [IT]:Translations/CONTRIBUTING.it.md
 [JA]:Translations/CONTRIBUTING.ja.md
+[JV]:Translations/CONTRIBUTING.jv.md
 [KO_KR]:Translations/CONTRIBUTING.ko_kr.md
 [KU]:Translations/CONTRIBUTING.ku.md
 [LT]:Translations/CONTRIBUTING.lt.md
